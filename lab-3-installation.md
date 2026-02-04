@@ -145,7 +145,7 @@ sudo systemctl reboot
 ### Step 5.2 - Rebase to the signed image
 
 ```bash
-sudo rpm-ostree rebase ostree-image-signed:docker:ghcr.io/YOUR_USERNAME/my-custom-bluefin:latest
+sudo rpm-ostree rebase ostree-image-signed:docker://ghcr.io/YOUR_USERNAME/my-custom-bluefin:latest
 sudo systemctl reboot
 ```
 
